@@ -1,0 +1,7 @@
+[theme]
+base="light"
+primaryColor="#304340"
+[client]
+toolbarMode="minimal"
+[server]
+maxUploadSize=20
